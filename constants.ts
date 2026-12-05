@@ -2,7 +2,7 @@ import { ContactInfo, Project, SoftwareSkill, VolunteeringRole } from './types';
 import heroImg from './src/assets/images/bme_hero_workspace_1790301558874.jpg';
 import ivDropImg from './src/assets/images/iv_drop_monitor_1790301571073.jpg';
 import heartSoundImg from './src/assets/images/heart_sound_amplifier_1790301582517.jpg';
-import bloodFlowImg from './src/assets/images/blood_flow_detector_1790301606092.jpg';
+import bloodFlowImg from './src/assets/images/WhatsApp Image 2026-12-04 at 13.14.00.jpeg';
 import clinostatImg from './src/assets/images/clinostat_3d_1790301593722.jpg';
 
 export const PERSONAL_INFO: ContactInfo = {
@@ -35,7 +35,7 @@ export const PROJECTS: Project[] = [
       'Real-time gtt/min calculation and flow rate anomaly detection',
       'Automated visual and acoustic alarm triggers for line blockages and empty bags',
       'Modular clip-on ergonomic housing adaptable to standard IV tubing sets',
-      'Low-power microcontroller firmware with telemetry telemetry support'
+      'Low-power microcontroller firmware with telemetry support'
     ],
     toolsUsed: ['Altium Designer', 'LTspice', 'MATLAB', 'C / Embedded C', 'Logisim'],
     role: 'Lead Hardware & Analog Circuit Designer',
@@ -53,7 +53,7 @@ export const PROJECTS: Project[] = [
     title: 'Multi-Listener Heart Sound Amplifier',
     subtitle: 'Low-noise phonocardiogram analog amplifier & clinical teaching hub',
     category: 'Analog & Sensors',
-    overview: 'A clinical-grade phonocardiography unit featuring high-gain active analog filtration and a multi-headphone audio distribution network designed for bedside medical education and synchronous cardiac auscultation.',
+    overview: 'A clinical-grade phonocardiography unit featuring high-gain active analog filtration and a multi-headphone audio distribution network designed for bedside medical education and synchronized cardiac auscultation.',
     fullDescription: 'Auscultation is a cornerstone of cardiology, yet subtle heart murmurs, S3/S4 gallops, and regurgitant clicks are difficult to demonstrate to multiple medical students simultaneously. The Multi-Listener Heart Sound Amplifier couples a sensitive acoustic bell diaphragm with an ultra-low-noise preamplifier, tunable bandpass filtering (20 Hz - 2000 Hz) to isolate cardiac harmonics from respiratory noise, and an active audio distribution bus powering up to 4 synchronized listener channels without signal degradation.',
     image: heartSoundImg,
     keyFeatures: [
@@ -80,9 +80,10 @@ export const PROJECTS: Project[] = [
     subtitle: 'Non-invasive microvascular perfusion & hemodynamics detection module',
     category: 'Biomedical Devices',
     overview: 'An embedded diagnostic module utilizing optical reflectance and Doppler principles to measure peripheral vascular blood flow velocity, pulsatile indices, and tissue perfusion in real time.',
-    fullDescription: 'Evaluating peripheral microcirculation and tissue perfusion is vital in trauma assessment, diabetic limb preservation, and vascular reconstructive surgery. This autonomous instrument combines dual-wavelength optical sensing with high-speed analog signal acquisition to isolate the AC pulsatile component of microvascular blood flow. Onboard digital filtering algorithmically calculates pulse transit dynamics, relative perfusion index, and automated flow stagnation alerts.',
+    fullDescription: 'Evaluating peripheral microcirculation and tissue perfusion is vital in trauma assessment, diabetic limb preservation, and vascular reconstructive surgery. This autonomous instrument combines dual-wavelength optical sensing with high-speed analog signal acquisition to isolate the AC pulsatile component of microvascular blood flow. Onboard digital filtering algorithms calculate pulse transit dynamics, relative perfusion index, and automated flow-stagnation alerts.',
     image: bloodFlowImg,
     keyFeatures: [
+      'Real BDD project prototype photography',
       'Dual-wavelength optical reflectance sensor array for differential absorption analysis',
       'High-dynamic-range analog front-end isolating weak microvascular pulsatile waveforms',
       'Autonomous baseline auto-zeroing to compensate for variations in tissue pigment and probe pressure',
@@ -106,7 +107,7 @@ export const PROJECTS: Project[] = [
     subtitle: 'Multi-axis rotational apparatus for gravitational biology & space medicine',
     category: 'Microgravity & Research',
     overview: 'A dual-axis continuous rotational clinostat engineered to average Earth’s gravity vector to near-zero, enabling microgravity simulation for biological cell cultures and plant gravitropism experiments.',
-    fullDescription: 'Conducting gravitational biology experiments in low Earth orbit or aboard the ISS is prohibitively expensive. A 3D clinostat provides simulated functional weightlessness on the ground by rotating an inner sample chamber along two independent orthogonal axes with variable angular velocities. By continuously shifting the gravitational direction before the biological specimen can polarize its sedimentation or mechanosensitive ion channels, the net time-averaged gravity vector approaches zero (10^-2 g to 10^-3 g equivalent).',
+    fullDescription: 'Conducting gravitational biology experiments in low Earth orbit or aboard the ISS is prohibitively expensive. A 3D clinostat provides simulated functional weightlessness on the ground by continuously rotating an inner sample chamber along two independent orthogonal axes with variable angular velocities. By continuously shifting the gravitational direction before the biological specimen can polarize its sedimentation or mechanosensitive ion channels, the net time-averaged gravity vector approaches zero (10^-2 g to 10^-3 g equivalent).',
     image: clinostatImg,
     keyFeatures: [
       'Concentric orthogonal dual-gimbal rings with precision balanced rotational axes',
@@ -216,86 +217,20 @@ export const VOLUNTEERING_ROLES: VolunteeringRole[] = [
 ];
 
 export const SOFTWARE_SKILLS: SoftwareSkill[] = [
-  {
-    name: 'Altium Designer',
-    category: 'Engineering & EDA',
-    level: 'Skilled',
-    focus: 'Schematic capture, multi-layer PCB layout, signal routing, footprint creation, and fabrication Gerber generation for biomedical circuits.',
-    tags: ['PCB Layout', 'Design Rule Check', 'Schematic Capture', 'SMD Prototyping']
-  },
-  {
-    name: 'LTspice',
-    category: 'Engineering & EDA',
-    level: 'Skilled',
-    focus: 'Analog circuit modeling, AC frequency analysis, active filter synthesis (Butterworth/Chebyshev), transient simulation, and noise analysis.',
-    tags: ['Filter Design', 'Op-Amp Modeling', 'AC Analysis', 'Transient Response']
-  },
-  {
-    name: 'MATLAB',
-    category: 'Simulation & Computing',
-    level: 'Skilled',
-    focus: 'Biomedical signal processing (ECG/PPG/PCG filtering), algorithmic modeling, statistical analysis, and kinematic simulation of rotation vectors.',
-    tags: ['Signal Processing', 'Wavelet Transform', 'FFT Analysis', 'Kinematic Modeling']
-  },
-  {
-    name: 'Logisim',
-    category: 'Simulation & Computing',
-    level: 'Skilled',
-    focus: 'Digital logic design, combinational and sequential circuit simulation, register-transfer level (RTL) architecture modeling.',
-    tags: ['Digital Logic', 'State Machines', 'ALU Design', 'Gate-Level Simulation']
-  },
-  {
-    name: 'Vivado',
-    category: 'Engineering & EDA',
-    level: 'Limited / Foundational',
-    focus: 'FPGA hardware description and digital synthesis workflow using Vivado design suite for digital logic verification.',
-    tags: ['FPGA', 'Verilog / VHDL', 'Logic Synthesis', 'Xilinx Architecture']
-  },
-  {
-    name: 'Quartus Prime',
-    category: 'Engineering & EDA',
-    level: 'Limited / Foundational',
-    focus: 'Intel FPGA/CPLD synthesis, pin assignment, RTL simulation, and compilation for digital hardware prototyping.',
-    tags: ['Intel FPGA', 'RTL Viewer', 'Pin Mapping', 'Logic Analyzer']
-  },
-  {
-    name: 'Adobe Premiere Pro',
-    category: 'Media & PR Tools',
-    level: 'Skilled',
-    focus: 'Non-linear video editing, technical demonstration reels, event promotional teasers, audio synchronization, and color grading.',
-    tags: ['Video Editing', 'Audio Sync', 'PR Campaigns', 'Storyboarding']
-  },
-  {
-    name: 'Adobe After Effects',
-    category: 'Media & PR Tools',
-    level: 'Limited / Foundational',
-    focus: 'Motion typography, animated lower-thirds, graphic title reveals, and kinetic promotional teasers for engineering societies.',
-    tags: ['Motion Graphics', 'Visual PR', 'Kinetic Titles', 'Keyframe Animation']
-  },
-  {
-    name: 'Canva',
-    category: 'Media & PR Tools',
-    level: 'Skilled',
-    focus: 'Strategic social media visual campaigns, PR flyer aesthetics, branding guidelines, delegate passes, and event program collaterals.',
-    tags: ['Branding', 'Social PR', 'Brochures', 'Visual Design']
-  }
+  { name: 'Altium Designer', category: 'Engineering & EDA', level: 'Skilled', focus: 'Schematic capture, multi-layer PCB layout, signal routing, footprint creation, and fabrication Gerber generation for biomedical circuits.', tags: ['PCB Layout', 'Design Rule Check', 'Schematic Capture', 'SMD Prototyping'] },
+  { name: 'LTspice', category: 'Engineering & EDA', level: 'Skilled', focus: 'Analog circuit modeling, AC frequency analysis, active filter synthesis (Butterworth/Chebyshev), transient simulation, and noise analysis.', tags: ['Filter Design', 'Op-Amp Modeling', 'AC Analysis', 'Transient Response'] },
+  { name: 'MATLAB', category: 'Simulation & Computing', level: 'Skilled', focus: 'Biomedical signal processing (ECG/PPG/PCG filtering), algorithmic modeling, statistical analysis, and kinematic simulation of rotation vectors.', tags: ['Signal Processing', 'Wavelet Transform', 'FFT Analysis', 'Kinematic Modeling'] },
+  { name: 'Logisim', category: 'Simulation & Computing', level: 'Skilled', focus: 'Digital logic design, combinational and sequential circuit simulation, register-transfer level (RTL) architecture modeling.', tags: ['Digital Logic', 'State Machines', 'ALU Design', 'Gate-Level Simulation'] },
+  { name: 'Vivado', category: 'Engineering & EDA', level: 'Limited / Foundational', focus: 'FPGA hardware description and digital synthesis workflow using Vivado design suite for digital logic verification.', tags: ['FPGA', 'Verilog / VHDL', 'Logic Synthesis', 'Xilinx Architecture'] },
+  { name: 'Quartus Prime', category: 'Engineering & EDA', level: 'Limited / Foundational', focus: 'Intel FPGA/CPLD synthesis, pin assignment, RTL simulation, and compilation for digital hardware prototyping.', tags: ['Intel FPGA', 'RTL Viewer', 'Pin Mapping', 'Logic Analyzer'] },
+  { name: 'Adobe Premiere Pro', category: 'Media & PR Tools', level: 'Skilled', focus: 'Non-linear video editing, technical demonstration reels, event promotional teasers, audio synchronization, and color grading.', tags: ['Video Editing', 'Audio Sync', 'PR Campaigns', 'Storyboarding'] },
+  { name: 'Adobe After Effects', category: 'Media & PR Tools', level: 'Limited / Foundational', focus: 'Motion typography, animated lower-thirds, graphic title reveals, and kinetic promotional teasers for engineering societies.', tags: ['Motion Graphics', 'Visual PR', 'Kinetic Titles', 'Keyframe Animation'] },
+  { name: 'Canva', category: 'Media & PR Tools', level: 'Skilled', focus: 'Strategic social media visual campaigns, PR flyer aesthetics, branding guidelines, delegate passes, and event program collaterals.', tags: ['Branding', 'Social PR', 'Brochures', 'Visual Design'] }
 ];
 
 export const BIOMEDICAL_AREAS = [
-  {
-    title: 'Biomedical Instrumentation',
-    description: 'Front-end biosignal amplification, isolation amplifiers, optical transimpedance circuitry, and clinical device reliability.'
-  },
-  {
-    title: 'Analog Filter Design & DSP',
-    description: 'Active op-amp filter networks, high CMRR instrumentation topologies, baseline drift removal, and Fourier signal analysis.'
-  },
-  {
-    title: 'Microgravity Bio-Mechanisms',
-    description: 'Multi-axis clinostat simulation, time-averaged gravitational neutralization, and mechanical apparatus design for cell biology.'
-  },
-  {
-    title: 'Technical PR & Leadership',
-    description: 'Cross-functional engineering leadership, media campaign direction for IEEE EMBS / MTTS, and database system coordination.'
-  }
+  { title: 'Biomedical Instrumentation', description: 'Front-end biosignal amplification, isolation amplifiers, optical transimpedance circuitry, and clinical device reliability.' },
+  { title: 'Analog Filter Design & DSP', description: 'Active op-amp filter networks, high CMRR instrumentation topologies, baseline drift removal, and Fourier signal analysis.' },
+  { title: 'Microgravity Bio-Mechanisms', description: 'Multi-axis clinostat simulation, time-averaged gravitational neutralization, and mechanical apparatus design for cell biology.' },
+  { title: 'Technical PR & Leadership', description: 'Cross-functional engineering leadership, media campaign direction for IEEE EMBS / MTTS, and database system coordination.' }
 ];
